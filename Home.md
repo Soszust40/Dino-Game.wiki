@@ -29,12 +29,3 @@ These settings directly configure the parameters for the NEAT (NeuroEvolution of
 * **Max Stagnation:** The number of generations a species is allowed to exist without any improvement in its top fitness score. If it exceeds this, the species is considered "stagnant" and is removed.
 * **Survival Threshold:** The percentage (from 0.01 to 1.0) of the worst-performing dinos within each species that are eliminated every generation.
 * **Species Elitism:** The number of top-performing dinos in a species that are guaranteed to pass on to the next generation without any mutations.
-
----
-
-### ⚙️ Other Menu Actions
-
-* **Save Settings:** Saves all the configured options in both categories.
-* **Restore Defaults:** Resets all UI fields in the settings menu to their original default values. You must still click "Save Settings" to make these defaults permanent.
-* **Reset High Scores:** Permanently deletes the saved high score files for both the Player and the AI, resetting them to 0.
-* **Back to Main Menu:** Returns to the main menu. Any changes you made in the settings will *not* be saved unless you clicked "Save Settings" first.
